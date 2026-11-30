@@ -51,7 +51,7 @@ Textbook: Jonathan Katz, Yehuda Lindell: "Introduction to Modern Cryptography. S
 | 11.09 | Number Theory, Group Theory, and Hardness Assumptions | [Lecture 9](lectures/lecture9.pdf) | |
 | 11.16 | Key Agreement and Public-Key Encryption | [Lecture 10](lectures/lecture10.pdf) | HW5 |
 | 11.23 | NO CLASS -- Thanksgiving Break | | |
-| 11.30 | Digital Signatures | | HW6 |
+| 11.30 | Digital Signatures and Final Exam Review | [Lecture 11](lectures/lecture11.pdf) <br> [Lecture 12 -- Final Review](lectures/lecture12.pdf) | HW6 |
 
 | Final Week   | Materials
 | :--- |:---  |
